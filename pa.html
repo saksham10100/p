@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Love Quest ❤️</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 50px;
+  }
+
+  .box {
+    background: #16213e;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: auto;
+  }
+
+  button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #e94560;
+    color: white;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #ff2e63;
+  }
+
+  .hidden {
+    display: none;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="box" id="step1">
+  <h2>Welcome, [Parkhee] 💕</h2>
+  <p>To unlock a special message, you must answer one question...</p>
+  <p>Who loves you the most? 😏</p>
+
+  <button onclick="wrong()">Someone else 😜</button>
+  <button onclick="correct()">You ❤️</button>
+</div>
+
+<div class="box hidden" id="step2">
+  <h2>Correct 😌</h2>
+  <p>Next question…</p>
+  <p>When did I fall for you?</p>
+
+  <button onclick="correct2()">The moment I met you</button>
+  <button onclick="wrong()">I don’t know</button>
+</div>
+
+<div class="box hidden" id="final">
+  <h2>💖 You unlocked my heart 💖</h2>
+  <p>
+    From the first moment, something about you felt different.  
+    You became my happiness, my peace, and my favorite person.
+  </p>
+
+  <p>
+    I don’t just love you… I choose you. Every single day. ❤️
+  </p>
+</div>
+
+<script>
+function correct() {
+  document.getElementById("step1").style.display = "none";
+  document.getElementById("step2").style.display = "block";
+}
+
+function correct2() {
+  document.getElementById("step2").style.display = "none";
+  document.getElementById("final").style.display = "block";
+}
+
+function wrong() {
+  alert("Wrong answer 😜 Try again!");
+}
+</script>
+
+</body>
+</html>
